@@ -53,11 +53,19 @@ Confusion matrix (Logistic Regression): 190 true negatives, 57 false positives, 
 
 The dashboard has five pages: Overview, Attrition Analysis, Department and Role, Risk Analysis, Machine Learning.
 
-| | |
-|---|---|
-| ![Overview](reports/01_overview.png) | ![Attrition Analysis](reports/02_attrition_analysis.png) |
-| ![Department and Role](reports/03_department_and_role.png) | ![Risk Analysis](reports/04_risk_analysis.png) |
+### Overview
+![Overview](reports/01_overview.png)
 
+### Attrition Analysis
+![Attrition Analysis](reports/02_attrition_analysis.png)
+
+### Department and Role
+![Department and Role](reports/03_department_and_role.png)
+
+### Risk Analysis
+![Risk Analysis](reports/04_risk_analysis.png)
+
+### Machine Learning
 ![Machine Learning](reports/05_machine_learning.png)
 
 The file is `dashboard/HR_Attrition_Dashboard.pbix` (open with Power BI Desktop on Windows).
