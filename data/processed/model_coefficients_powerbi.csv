@@ -1,0 +1,67 @@
+Feature,Feature_Type,Coefficient,Absolute_Coefficient,Direction
+JobRole_Research Director,Categorical,-1.6027,1.6027,Negative
+JobRole_Sales Representative,Categorical,1.1411,1.1411,Positive
+JobRole_Laboratory Technician,Categorical,1.1171,1.1171,Positive
+BusinessTravel_Non-Travel,Categorical,-0.9915,0.9915,Negative
+BusinessTravel_Travel_Frequently,Categorical,0.8847,0.8847,Positive
+OverTime_No,Categorical,-0.8632,0.8632,Negative
+OverTime_Yes,Categorical,0.8628,0.8628,Positive
+EducationField_Human Resources,Categorical,0.8312,0.8312,Positive
+AgeGroup_36-45,Categorical,-0.7665,0.7665,Negative
+EducationField_Other,Categorical,-0.7614,0.7614,Negative
+YearsSinceLastPromotion,Numerical,0.737,0.737,Positive
+AgeGroup_56-65,Categorical,0.6361,0.6361,Positive
+TotalWorkingYears,Numerical,-0.6246,0.6246,Negative
+NumCompaniesWorked,Numerical,0.5904,0.5904,Positive
+TenureGroup_Early Tenure,Categorical,0.5756,0.5756,Positive
+JobRole_Healthcare Representative,Categorical,-0.5415,0.5415,Negative
+JobRole_Manager,Categorical,-0.5118,0.5118,Negative
+JobRole_Human Resources,Categorical,0.5084,0.5084,Positive
+MaritalStatus_Single,Categorical,0.507,0.507,Positive
+JobLevel,Numerical,0.4802,0.4802,Positive
+TenureGroup_Long Tenure,Categorical,-0.4753,0.4753,Negative
+AgeGroup_46-55,Categorical,0.4731,0.4731,Positive
+EnvironmentSatisfaction,Numerical,-0.4293,0.4293,Negative
+YearsWithCurrManager,Numerical,-0.4156,0.4156,Negative
+JobSatisfaction,Numerical,-0.4153,0.4153,Negative
+MaritalStatus_Divorced,Categorical,-0.3962,0.3962,Negative
+Age,Numerical,-0.3835,0.3835,Negative
+Department_Sales,Categorical,0.3572,0.3572,Positive
+EducationField_Technical Degree,Categorical,0.3449,0.3449,Positive
+DistanceFromHome,Numerical,0.3245,0.3245,Positive
+AgeGroup_26-35,Categorical,-0.3236,0.3236,Negative
+PromotionRatio,Numerical,-0.3082,0.3082,Negative
+JobInvolvement,Numerical,-0.3021,0.3021,Negative
+RelationshipSatisfaction,Numerical,-0.2983,0.2983,Negative
+TenureGroup_Developing Tenure,Categorical,-0.2911,0.2911,Negative
+EducationField_Life Sciences,Categorical,-0.2782,0.2782,Negative
+YearsAtCompany,Numerical,0.2736,0.2736,Positive
+PercentSalaryHike,Numerical,-0.2694,0.2694,Negative
+WorkLifeBalance,Numerical,-0.2342,0.2342,Negative
+YearsPerCompany,Numerical,0.2219,0.2219,Positive
+YearsInCurrentRole,Numerical,-0.2109,0.2109,Negative
+CareerStage_Early Career,Categorical,0.2036,0.2036,Positive
+MonthlyIncome,Numerical,-0.2024,0.2024,Negative
+Department_Human Resources,Categorical,-0.199,0.199,Negative
+StockOptionLevel,Numerical,-0.1974,0.1974,Negative
+TenureGroup_Established Tenure,Categorical,0.1904,0.1904,Positive
+DailyRate,Numerical,-0.1815,0.1815,Negative
+JobRole_Manufacturing Director,Categorical,-0.1767,0.1767,Negative
+PerformanceRating,Numerical,0.1754,0.1754,Positive
+EducationField_Medical,Categorical,-0.1752,0.1752,Negative
+Gender_Female,Categorical,-0.1744,0.1744,Negative
+Gender_Male,Categorical,0.174,0.174,Positive
+CareerStage_Senior Career,Categorical,-0.1695,0.1695,Negative
+Department_Research & Development,Categorical,-0.1587,0.1587,Negative
+TrainingTimesLastYear,Numerical,-0.1521,0.1521,Negative
+CareerStage_Experienced,Categorical,-0.1498,0.1498,Negative
+CareerStage_Mid Career,Categorical,0.1152,0.1152,Positive
+MaritalStatus_Married,Categorical,-0.1112,0.1112,Negative
+BusinessTravel_Travel_Rarely,Categorical,0.1064,0.1064,Positive
+JobRole_Sales Executive,Categorical,0.095,0.095,Positive
+Education,Numerical,0.0593,0.0593,Positive
+HourlyRate,Numerical,-0.0552,0.0552,Negative
+EducationField_Marketing,Categorical,0.0382,0.0382,Positive
+JobRole_Research Scientist,Categorical,-0.0294,0.0294,Negative
+AgeGroup_18-25,Categorical,-0.0194,0.0194,Negative
+MonthlyRate,Numerical,-0.0151,0.0151,Negative
